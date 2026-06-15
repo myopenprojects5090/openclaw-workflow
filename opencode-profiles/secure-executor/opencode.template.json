@@ -1,0 +1,103 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "lmstudio": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "LM Studio (local)",
+      "options": {
+        "baseURL": "__LM_STUDIO_BASE_URL__"
+      },
+      "models": {
+        "__LM_STUDIO_MODEL__": {
+          "name": "Local LM Studio model"
+        }
+      }
+    }
+  },
+  "permission": {
+    "*": "ask",
+    "read": {
+      "*": "allow",
+      "*.env": "deny",
+      "*.env.*": "deny",
+      "*.env.example": "allow",
+      "**/id_rsa": "deny",
+      "**/id_ed25519": "deny"
+    },
+    "glob": "allow",
+    "grep": "allow",
+    "edit": "allow",
+    "webfetch": "allow",
+    "websearch": "allow",
+    "external_directory": "deny",
+    "doom_loop": "ask",
+    "bash": {
+      "*": "ask",
+      "pwd": "allow",
+      "ls *": "allow",
+      "dir *": "allow",
+      "git status*": "allow",
+      "git diff*": "allow",
+      "git log*": "allow",
+      "git branch --show-current": "allow",
+      "git remote -v": "allow",
+      "python --version": "allow",
+      "python -m py_compile *": "allow",
+      "python -m pytest *": "allow",
+      "python *.py": "allow",
+      ".\\.venv\\Scripts\\python.exe -m py_compile *": "allow",
+      ".\\.venv\\Scripts\\python.exe -m pytest *": "allow",
+      ".\\.venv\\Scripts\\python.exe *.py": "allow",
+      "java -version": "allow",
+      ".\\gradlew test*": "allow",
+      ".\\gradlew.bat test*": "allow",
+      "./gradlew test*": "allow",
+      ".\\run-gradle.ps1 test*": "allow",
+      "powershell -NoProfile -ExecutionPolicy Bypass -File .\\run-gradle.ps1 test*": "allow",
+      "node --version": "allow",
+      "npm test*": "allow",
+      "npm run test*": "allow",
+      "npm run build*": "allow",
+      "npm run lint*": "allow",
+      "pnpm test*": "allow",
+      "pnpm run test*": "allow",
+      "pnpm run build*": "allow",
+      "yarn test*": "allow",
+      "yarn build*": "allow",
+      "dotnet --version": "allow",
+      "dotnet test*": "allow",
+      "dotnet build*": "allow",
+      "go version": "allow",
+      "go test*": "allow",
+      "go build*": "allow",
+      "cargo --version": "allow",
+      "cargo test*": "allow",
+      "cargo build*": "allow",
+      "cargo clippy*": "allow",
+      "rm *": "deny",
+      "del *": "deny",
+      "erase *": "deny",
+      "rmdir *": "deny",
+      "git push*": "deny",
+      "git commit*": "deny",
+      "pip install*": "deny",
+      "python -m pip install*": "deny",
+      ".\\.venv\\Scripts\\python.exe -m pip install*": "deny",
+      "npm install*": "deny",
+      "npm add*": "deny",
+      "npm publish*": "deny",
+      "pnpm install*": "deny",
+      "pnpm add*": "deny",
+      "pnpm publish*": "deny",
+      "yarn install*": "deny",
+      "yarn add*": "deny",
+      "yarn publish*": "deny",
+      "mvn deploy*": "deny",
+      "gradle publish*": "deny",
+      ".\\gradlew publish*": "deny",
+      ".\\gradlew.bat publish*": "deny",
+      "dotnet nuget push*": "deny",
+      "cargo publish*": "deny"
+    }
+  }
+}

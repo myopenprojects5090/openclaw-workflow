@@ -1,0 +1,16 @@
+{
+  "name": "opencode-container-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Narrow MCP bridge that lets OpenClaw run the hardened OpenCode container executor.",
+  "scripts": {
+    "start": "node src/server.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.5"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  }
+}

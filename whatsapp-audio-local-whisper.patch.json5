@@ -1,0 +1,19 @@
+{
+  env: {
+    vars: {
+      WHISPER_CPP_MODEL: "D:\\OpenClawOpenCodeWorkflow\\models\\whisper\\ggml-base.en.bin"
+    }
+  },
+  tools: {
+    media: {
+      audio: {
+        enabled: true,
+        language: "en",
+        timeoutSeconds: 120,
+        maxChars: 4000,
+        echoTranscript: true,
+        echoFormat: "Transcript: \"{transcript}\""
+      }
+    }
+  }
+}

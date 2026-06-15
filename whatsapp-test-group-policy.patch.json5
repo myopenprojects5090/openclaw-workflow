@@ -1,0 +1,17 @@
+{
+  channels: {
+    whatsapp: {
+      accounts: {
+        default: {
+          groupPolicy: "allowlist",
+          groupAllowFrom: ["*"],
+          groups: {
+            "120363408995578433@g.us": {
+              requireMention: false
+            }
+          }
+        }
+      }
+    }
+  }
+}

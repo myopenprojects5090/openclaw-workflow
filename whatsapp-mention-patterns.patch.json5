@@ -1,0 +1,25 @@
+{
+  messages: {
+    groupChat: {
+      mentionPatterns: [
+        "\\b@?openclaw\\b",
+        "\\b@?open\\s*claw\\b",
+        "\\b@?claw\\b"
+      ]
+    }
+  },
+  channels: {
+    whatsapp: {
+      accounts: {
+        default: {
+          mentionPatterns: {
+            mode: "deny",
+            allowIn: [
+              "120363408995578433@g.us"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

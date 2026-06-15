@@ -1,0 +1,24 @@
+# Generated OpenCode workspaces and caches
+agent-workspaces/*
+openclaw-workspace/agent-workspaces/*
+!agent-workspaces/.gitkeep
+
+# Local runtime noise
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.gradle-cache/
+node_modules/
+target/
+build/
+dist/
+*.log
+
+# Local secrets/tokens
+*.token
+*.pat
+gh-token*
+github-token*
+
+# Whisper model (141MB)
+models/whisper/ggml-base.en.bin

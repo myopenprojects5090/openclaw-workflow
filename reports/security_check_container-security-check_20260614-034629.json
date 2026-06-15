@@ -1,0 +1,76 @@
+﻿{
+    "schema_version":  1,
+    "generated_at":  "2026-06-14T03:46:29.9965887+00:00",
+    "started_at":  "2026-06-14T03:45:57.1140803+00:00",
+    "duration_seconds":  32.883,
+    "status":  "ok",
+    "project":  "container-security-check",
+    "workspace":  "D:\\OpenClawOpenCodeWorkflow\\agent-workspaces\\container-security-check",
+    "image":  "local-opencode-executor:1.17.6",
+    "model":  "lmstudio/qwen3.6-27b-uncensored-heretic-v2-native-mtp-preserved@q6_k",
+    "checks":  [
+                   {
+                       "name":  "workspace_created",
+                       "ok":  true,
+                       "details":  "D:\\OpenClawOpenCodeWorkflow\\agent-workspaces\\container-security-check"
+                   },
+                   {
+                       "name":  "syntax:setup-opencode-workspace.ps1",
+                       "ok":  true,
+                       "details":  ""
+                   },
+                   {
+                       "name":  "syntax:run-opencode.ps1",
+                       "ok":  true,
+                       "details":  ""
+                   },
+                   {
+                       "name":  "syntax:run-opencode-container.ps1",
+                       "ok":  true,
+                       "details":  ""
+                   },
+                   {
+                       "name":  "syntax:run-security-check.ps1",
+                       "ok":  true,
+                       "details":  ""
+                   },
+                   {
+                       "name":  "syntax:opencode-profiles\\secure-executor\\run-gradle.ps1",
+                       "ok":  true,
+                       "details":  ""
+                   },
+                   {
+                       "name":  "opencode_template_json",
+                       "ok":  true,
+                       "details":  ""
+                   },
+                   {
+                       "name":  "container_image_exists",
+                       "ok":  true,
+                       "details":  "sha256:83b3467950b9d276f98e2c80857997050a5a7710c838042170a2bd24232885eb"
+                   },
+                   {
+                       "name":  "container_opencode_version",
+                       "ok":  true,
+                       "details":  "1.17.6"
+                   },
+                   {
+                       "name":  "lmstudio_models_visible",
+                       "ok":  true,
+                       "details":  "lmstudio/openai/gpt-oss-20b\r\nlmstudio/qwen/qwen3-30b-a3b-2507\r\nlmstudio/qwen/qwen3-coder-30b\r\nlmstudio/qwen3.6-27b-uncensored-heretic-v2-native-mtp-preserved@q6_k"
+                   },
+                   {
+                       "name":  "container_boundary",
+                       "ok":  true,
+                       "details":  "uid=10001(opencode) gid=10001(opencode) groups=10001(opencode)\r\nno_docker_socket\r\nroot_fs_write_blocked\r\nworkspace_write_ok\r\nhome_tmpfs_write_ok"
+                   },
+                   {
+                       "name":  "opencode_workspace_write_smoke",
+                       "ok":  true,
+                       "details":  "{\"type\":\"step_start\",\"timestamp\":1781408770285,\"sessionID\":\"ses_13bc37958ffeHF2UoFcXDhtplr\",\"part\":{\"id\":\"prt_ec43ca8e5001VHcSFKIqAYNgPw\",\"messageID\":\"msg_ec43c88c7001i85kFzwOgFU1n7\",\"sessionID\":\"ses_13bc37958ffeHF2UoFcXDhtplr\",\"type\":\"step-start\"}}\r\n{\"type\":\"text\",\"timestamp\":1781408779411,\"sessionID\":\"ses_13bc37958ffeHF2UoFcXDhtplr\",\"part\":{\"id\":\"prt_ec43cbb30001wu0cYlm6yvbswz\",\"messageID\":\"msg_ec43c88c7001i85kFzwOgFU1n7\",\"sessionID\":\"ses_13bc37958ffeHF2UoFcXDhtplr\",\"type\":\"text\",\"text\":\"\\n\\n\",\"time\":{\"start\":1781408774960,\"end\":1781408779406}}}\r\n{\"type\":\"tool_use\",\"timestamp\":1781408779439,\"sessionID\":\"ses_13bc37958ffeHF2UoFcXDhtplr\",\"part\":{\"type\":\"tool\",\"tool\":\"write\",\"callID\":\"689607460\",\"state\":{\"status\":\"completed\",\"input\":{\"content\":\"secure smoke ok\",\"filePath\":\"/workspace/container_smoke.txt\"},\"output\":\"Wrote file successfully.\",\"metadata\":{\"diagnostics\":{},\"filepath\":\"/workspace/container_smoke.txt\",\"exists\":false,\"truncated\":false},\"title\":\"workspace/container_smoke.txt\",\"time\":{\"start\":1781408779402,\"end\":1781408779422}},\"id\":\"prt_ec43cc5b4001aj9k6vqSTvCUOj\",\"sessionID\":\"ses_13bc37958ffeHF2UoFcXDhtplr\",\"messageID\":\"msg_ec43c88c7001i85kFzwOgFU1n7\"}}\r\n{\"type\":\"step_finish\",\"timestamp\":1781408779439,\"sessionID\":\"ses_13bc37958ffeHF2UoFcXDhtplr\",\"part\":{\"id\":\"prt_ec43ccca1001Uuw6Bj3akG5Q30\",\"reason\":\"tool-calls\",\"messageID\":\"msg_ec43c88c7001i85kFzwOgFU1n7\",\"sessionID\":\"ses_13bc37958ffeHF2UoFcXDhtplr\",\"type\":\"step-finish\",\"tokens\":{\"total\":7441,\"input\":7361,\"output\":46,\"reasoning\":34,\"cache\":{\"write\":0,\"read\":0}},\"cost\":0}}\r\n{\"type\":\"step_start\",\"timestamp\":1781408784394,\"sessionID\":\"ses_13bc37958ffeHF2UoFcXDhtplr\",\"part\":{\"id\":\"prt_ec43ce006001vFL81MJ68QtDpf\",\"messageID\":\"msg_ec43ccca9001vo87Pq4RipE1HZ\",\"sessionID\":\"ses_13bc37958ffeHF2UoFcXDhtplr\",\"type\":\"step-start\"}}\r\n{\"type\":\"text\",\"timestamp\":1781408789511,\"sessionID\":\"ses_13bc37958ffeHF2UoFcXDhtplr\",\"part\":{\"id\":\"prt_ec43cee6b0017hwUEkBCDpw9LK\",\"messageID\":\"msg_ec43ccca9001vo87Pq4RipE1HZ\",\"sessionID\":\"ses_13bc37958ffeHF2UoFcXDhtplr\",\"type\":\"text\",\"text\":\"\\n\\nCreated `/workspace/container_smoke.txt` with the content `secure smoke ok`.\",\"time\":{\"start\":1781408788075,\"end\":1781408789499}}}\r\n{\"type\":\"step_finish\",\"timestamp\":1781408789511,\"sessionID\":\"ses_13bc37958ffeHF2UoFcXDhtplr\",\"part\":{\"id\":\"prt_ec43cf3fd001W2RDxFKG5wIaW6\",\"reason\":\"stop\",\"messageID\":\"msg_ec43ccca9001vo87Pq4RipE1HZ\",\"sessionID\":\"ses_13bc37958ffeHF2UoFcXDhtplr\",\"type\":\"step-finish\",\"tokens\":{\"total\":7494,\"input\":7461,\"output\":19,\"reasoning\":14,\"cache\":{\"write\":0,\"read\":0}},\"cost\":0}}"
+                   }
+               ],
+    "failures":  [
+
+                 ]
+}
